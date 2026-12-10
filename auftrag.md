@@ -26,11 +26,11 @@ Link: https://www.instagram.com/wienerpraterkoidls/
 
 ## Schritt 2 – Teaser-Story „Gestolpert ins Volare“ posten – heute 17:00
 
-Story-Schritt: Hol dir das Video über den Link „Video zum Posten“ unten (12 Sekunden, „wo landet er?“). Falls du es nicht laden kannst, sag es mir, dann häng ich es an. Poste es für @wienerpraterkoidls genau so als Story – nichts am Video verändern, keine zusätzlichen Texte oder Sticker, nur einen kleinen Link-Sticker „Zum Reel“ unten mittig zu unserem Reel „Eigentlich wollt ich nur vorbeigehen. 🧣“ vom 4.12., ohne etwas zu verdecken. Zeig mir die Story vor dem Posten.
+Story-Schritt: Hol dir das Video über den Link „Video zum Posten“ unten (12 Sekunden, „wo landet er?“). Falls du es nicht laden kannst, sag es mir, dann häng ich es an. Poste es für @wienerpraterkoidls genau so als Story – nichts am Video verändern, keine zusätzlichen Texte oder Sticker, nur einen Link-Sticker zu unserem Reel „Eigentlich wollt ich nur vorbeigehen. 🧣“ vom 4.12. – Stil weiß, Text „Zur Auflösung“ – genau in die freie Fläche unten mittig direkt unter dem Schriftzug „DIE AUFLÖSUNG“ mit dem roten Pfeil (ca. 85 % der Bildhöhe), nichts vom Bild oder Rahmen verdecken. Zeig mir die Story vor dem Posten.
 
 Link: https://www.instagram.com/wienerpraterkoidls/reels/
 
-Video zum Posten: https://raw.githubusercontent.com/nilskoidl/koidls-muse/main/medien/2026-12-10_volare-teaser.mp4
+Video zum Posten: https://raw.githubusercontent.com/nilskoidl/koidls-muse/main/medien/2026-12-10_volare-teaser-v2.mp4
 
 ## Schritt 3 – Rundum-sorglos: alle Kommentare unter „Gestolpert ins Volare“
 
