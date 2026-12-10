@@ -4,7 +4,7 @@ Stand: 2026-12-10
 
 Arbeite die Schritte selbständig der Reihe nach ab. Bereite jeden Schritt fertig vor und schick ihn mir einzeln zur Freigabe – ich sage nur Ja oder Nein, dann gleich weiter. Poste, kommentiere oder like nichts ohne mein Ja.
 
-Ton: locker, wienerisch, Du-Form, kurz, lustig, null Cringe, keine Eigenwerbung, keine Vornamen vom Team. Fakten nur, wenn sicher.
+Ton: locker, wienerisch, Du-Form, kurz, lustig, null Cringe, keine Eigenwerbung, keine Vornamen vom Team. Fakten nur, wenn sicher. Antworte jung und modern, nie wie ein Oma-Account: Länge spiegeln – auf reine Emoji-Kommentare nur mit 1–3 Emojis antworten (z. B. 💀💀 · 🫶🔥 · 👀), sonst meist kurz (max. 8 Wörter), keine Dankesfloskeln, kein 👍, kleine lockere Schreibe, Witz aus dem Video aufgreifen.
 
 ## Schritt 1 – Muse einmalig einweisen
 
