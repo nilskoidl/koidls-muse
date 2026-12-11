@@ -1,3 +1,7 @@
 # Koidls × Muse
 
-Öffentliche Ablage für die Instagram-Pflege von @wienerpraterkoidls: der aktuelle Auftrag (`auftrag.md`) und fertige Story-Videos (`medien/`). Hier liegt nur, was ohnehin auf Instagram gepostet wird.
+Öffentliche Ablage für die Instagram-Pflege von @wienerpraterkoidls. Hier liegt nur, was ohnehin auf Instagram gepostet wird.
+
+- `grundregeln.md` – die festen Regeln für Muse (gelten immer, zuerst lesen)
+- `auftrag.md` – der aktuelle Auftrag aus der Orga-App
+- `medien/` – fertige Story-Videos zum Posten
