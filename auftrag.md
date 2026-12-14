@@ -4,8 +4,8 @@ Lies zuerst deine Grundregeln: https://raw.githubusercontent.com/nilskoidl/koidl
 
 Mach NUR diesen 1 Schritt – nichts anderes und nichts von dir aus. Dieser Auftrag ersetzt alle früheren. Poste, ändere oder lösche nichts ohne mein Ja.
 
-## Schritt 1 von 1 – Musik-Abmahnung: 65 Reels archivieren:
-Für @wienerpraterkoidls: Bitte ARCHIVIERE die folgenden 65 Reels (in der Instagram-App: Beitrag öffnen → ⋯ → „Archivieren“). NICHT löschen, nur archivieren – sie sollen für uns im Archiv erhalten bleiben (Grund: Musik-Urheberrecht, die Reels haben geschützte Songs). Sonst nichts ändern: keine Captions, keine Musik, keine anderen Beiträge anfassen. Zeig mir vorher kurz die Liste und frag mich einmal, ob du loslegen darfst; nach meinem Ja alle 65 nacheinander archivieren. Ist ein Reel schon archiviert oder nicht auffindbar, überspring es und vermerke es. Kannst du nicht archivieren (Funktion fehlt dir), sag es mir sofort und mach nichts anderes stattdessen. Am Ende: Liste ✅ archiviert / ⏭️ schon archiviert / ❌ ging nicht.
+## Schritt 1 von 1 – 65 alte Reels archivieren:
+Für @wienerpraterkoidls: Bitte ARCHIVIERE die folgenden 65 Reels (in der Instagram-App: Beitrag öffnen → ⋯ → „Archivieren“). NICHT löschen, nur archivieren – sie sollen für uns im Archiv erhalten bleiben. Sonst nichts ändern: keine Captions, keine Musik, keine anderen Beiträge anfassen. Zeig mir vorher kurz die Liste und frag mich einmal, ob du loslegen darfst; nach meinem Ja alle 65 nacheinander archivieren. Ist ein Reel schon archiviert oder nicht auffindbar, überspring es und vermerke es. Kannst du nicht archivieren (Funktion fehlt dir), sag es mir sofort und mach nichts anderes stattdessen. Am Ende: Liste ✅ archiviert / ⏭️ schon archiviert / ❌ ging nicht.
 
 1. https://www.instagram.com/reel/DfVBPINsD-M/
 2. https://www.instagram.com/reel/DeJ-AkjMXnp/
