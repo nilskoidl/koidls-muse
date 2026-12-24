@@ -4,4 +4,4 @@
 
 - `grundregeln.md` – die festen Regeln für Muse (gelten immer, zuerst lesen)
 - `auftrag.md` – der aktuelle Auftrag aus der Orga-App
-- `medien/` – fertige Story-Videos zum Posten
+- `medien/` – fertige Bilder und Videos für Storys und Carousels
